@@ -1,0 +1,30 @@
+.card {
+  width: 250px;
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.price {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.stock {
+  padding: 6px 14px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.in {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.out {
+  background: #fee2e2;
+  color: #991b1b;
+}
